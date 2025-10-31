@@ -1,0 +1,28 @@
+# T-Shirt 3D Model Setup
+
+## IMPORTANT: You need to download a real T-shirt GLB model!
+
+The placeholder file `shirt_baked.glb` needs to be replaced with an actual 3D model.
+
+### Option 1: Download from Sketchfab (Recommended)
+1. Go to: https://sketchfab.com/3d-models/t-shirt-e85ff2bbd6454582a0f49e384668fb76
+2. Click "Download 3D Model"
+3. Select "glTF" format
+4. Extract and rename the .glb file to `shirt_baked.glb`
+5. Place it in the `public/` folder
+
+### Option 2: Use the threejs-t-shirt model
+1. Clone: https://github.com/Starklord17/threejs-t-shirt
+2. Copy their `public/shirt_baked.glb` file
+3. Paste it into your `public/` folder
+
+### Option 3: Download from Ready Player Me
+https://readyplayer.me/asset-library (Free T-shirt models)
+
+### What the model needs:
+- GLB or GLTF format
+- Named mesh: "T_Shirt_male" or similar
+- Material: "lambert1" or any standard material
+- Clean topology for good performance
+
+After replacing the model, your T-shirt will look exactly like the reference!
